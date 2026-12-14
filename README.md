@@ -17,8 +17,8 @@ Central release index for the **NIPUN Android Application** across DEV, STAGE, a
 | Environment | Version | Build | Release Type | Build Date | Status | APK |
 |---|---|---|---|---|---|---|
 | 🟣 **ESDS DEV** | `2.0.0` | `10070` | Release | 19 Nov 2026 | 🧪 Development | [⬇️ Download](https://drive.google.com/file/d/1gq1G2kQi1Dm4OMeqyYHfrcKsiokhwWbH/view?usp=sharing) |
-| 🟠 **ESDS STAGE** | `2.0.1` | `100073` | Release | 24 Nov 2026 | 🔍 Testing | [⬇️ Download](https://drive.google.com/file/d/1tQ9qFJtzgBDFCJrp-OAppGaaOTvxvFW-/view?usp=drive_link) |
-| 🟢 **ESDS PROD** | `2.0.1` | `100073` | Release | 24 Nov 2026 | 🔍 Production | [⬇️ Download](https://drive.google.com/file/d/1HMDQ5YnBpDQfyV7yzjuwQ3dPHIU0zpkV/view?usp=drive_link) |
+| 🟠 **ESDS STAGE** | `2.1.0` | `100070` | Release | 14 DEC 2026 | 🔍 Testing | [⬇️ Download](https://drive.google.com/file/d/1rpUxfp6594KYx7F-usPG_t0aNronNlck/view?usp=sharing) |
+| 🟢 **ESDS PROD** | `2.0.0` | `100070` | Release | 19 Nov 2026 | 🔍 Production | [⬇️ Download](https://drive.google.com/file/d/1kEa9XPqqW_oJYu5g1BihuVuqlUj8GIjm/view?usp=sharing) |
 
 
 ### VOPA-AWS
