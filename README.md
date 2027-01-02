@@ -16,7 +16,7 @@ Central release index for the **NIPUN Android Application** across DEV, STAGE, a
 
 | Environment | Version | Build | Release Type | Build Date | Status | APK |
 |---|---|---|---|---|---|---|
-| 🟣 **ESDS DEV** | `2.1.1.4` | `10079` | Release | 31 Dec 2026 | 🧪 Development | [⬇️ Download](https://drive.google.com/file/d/1wI0gBCbUJgKbQjhe8wIwfCFUtRO3RlxA/view?usp=sharing) |
+| 🟣 **ESDS DEV** | `2.1.1.4` | `10079` | Release | 02 Jan 2026 | 🧪 Development | [⬇️ Download](https://drive.google.com/file/d/1x6scB2ey_y3B2p66YMwn9OmHhfv9HcJe/view?usp=sharing) |
 | 🟠 **ESDS STAGE** | `2.1.1.4` | `100079` | Release | 31 DEC 2026 | 🔍 Testing | [⬇️ Download](https://drive.google.com/file/d/1Dm3s95Ve9-jqzi5jktNjcO0ScVmkUKYd/view?usp=sharing) |
 | 🟢 **ESDS PROD** | `2.1.1.4` | `100079` | Release | 31 Dec 2026 | 🔍 Production | [⬇️ Download](https://drive.google.com/file/d/1LXwnCDXkz3c2Hb6bE5-50PpDOHgSY5Fu/view?usp=sharing) |
 
